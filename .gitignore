@@ -9,5 +9,25 @@ wheels/
 # Virtual environments
 .venv
 
-# .env file
+# Environment files
 .env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Reports and output files (may contain sensitive data)
+report.md
+*.log
